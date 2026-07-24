@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Database
+db.sqlite3
+
+# Logs
+logs/
+
+# AI Database
+chroma_db/
+
+# Environment
+.env
+venv/
+
+# VS Code
+.vscode/
+
+# Media uploads
+media/
+
+# Python cache
+.pytest_cache/
